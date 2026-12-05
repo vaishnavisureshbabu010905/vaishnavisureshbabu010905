@@ -2,7 +2,7 @@
 <tr>
 <td width="260" valign="top" align="center">
 
-<img src="assets/photo.jpg" alt="Vaishnavi S" width="150"/>
+
 
 ### Vaishnavi S
 
@@ -39,7 +39,7 @@ Jan – May 2026
 <td valign="top">
 
 <p align="center">
-<img src="assets/avatar.png" alt="avatar" width="220"/>
+
 </p>
 
 ### 🧠 About Me
