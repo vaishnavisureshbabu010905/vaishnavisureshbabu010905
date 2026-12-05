@@ -68,15 +68,6 @@ Built full-stack features and architecture documentation for an air mobility man
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=vaishnavisureshbabu010905&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=A78BFA&icon_color=A78BFA&text_color=E2E8F0"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaishnavisureshbabu010905&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=A78BFA&text_color=E2E8F0"/>
-</p>
-
----
-
 ## 📫 Connect
 
 <p align="center">
