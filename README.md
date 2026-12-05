@@ -4,7 +4,10 @@
 
 <br>
 
-<img src="assets/photo.jpg" alt="Vaishnavi S" width="160" style="border-radius:50%"/>
+<img src="<img width="1060" height="1476" alt="vaishnavi_photo" src="https://github.com/user-attachments/assets/549ea714-c27f-4afc-828d-3c331387776c" /><img width="1060" height="1476" alt="vaishnavi_photo" src="https://github.com/user-attachments/assets/91b49fb0-99dd-4878-8a61-7a2326b734f7" />
+<img width="1060" height="1476" alt="vaishnavi_photo" src="https://github.com/user-attachments/assets/503ba7d0-9b0b-418b-b0a3-ba7fc1cc7f23" />
+<img width="1060" height="1476" alt="vaishnavi_photo" src="https://github.com/user-attachments/assets/9340c21a-ab97-4743-8e36-abb5c8321dfe" />
+" alt="Vaishnavi S" width="160" style="border-radius:50%"/>
 
 # Vaishnavi S
 
